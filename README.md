@@ -61,6 +61,6 @@ java -cp bin main.Main
 ---
 
 ## Author
-- **Student Name**: `<Your Name>`
-- **Student ID**: `<YOUR_STUDENT_ID>`
+- **Student Name**: `Minhaz Uddin Shihab`
+- **Student ID**: `241-35-499`
 - **Semester**: Fall 2026
